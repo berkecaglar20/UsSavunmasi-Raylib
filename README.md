@@ -2,10 +2,10 @@
 
 Algoritmalar ve Programlama (C Programlama) dersi dönem projesi (Alternatif 3).
 
-## Ekip Üyeleri
-- **Muzaffer Efe Topaloğlu** — `26253076`
-- **Ramazan İşçen** — `26253056`
-- **Berke Çağlar** — `26253901`
+## Ekip Üyeleri ve Katkıda Bulunanlar
+- **Muzaffer Efe Topaloğlu** — `26253076` (`@mtopaloglu26`)
+- **Ramazan İşçen** — `26253056` (`@ramazaniscn26`)
+- **Berke Çağlar** — `26253901` (`@berkecaglar20`)
 
 ## Klasör Yapısı
 - **`Calisma_YorumSatirli/`**: Ekip olarak üzerinde çalışabileceğimiz, her fonksiyonu ve kuralı detaylı Türkçe yorum satırlarıyla açıklanmış geliştirme sürümü.
