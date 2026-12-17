@@ -2,6 +2,9 @@
 
 Algoritmalar ve Programlama (C Programlama) dersi dönem projesi (Alternatif 3).
 
+## Oynanış Önizlemesi
+![Kale Savunması Oynanış](oynanis.gif)
+
 ## Ekip Üyeleri ve Katkıda Bulunanlar
 - **Muzaffer Efe Topaloğlu** — `26253076` (`@mtopaloglu26`)
 - **Ramazan İşçen** — `26253056` (`@ramazaniscn26`)
