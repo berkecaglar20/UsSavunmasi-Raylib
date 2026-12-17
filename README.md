@@ -12,8 +12,9 @@ Algoritmalar ve Programlama (C Programlama) dersi dönem projesi (Alternatif 3).
 - **`Teslim_YorumSatirsiz/`**: Hocaya teslim edilecek olan, tüm yorum satırlarından arındırılmış temiz sunum sürümü.
 
 ## Derleme ve Çalıştırma
-- **Windows (`C:\raylib` - MinGW-w64 GCC):** İlgili klasörde `derle_windows.bat` dosyasına çift tıklayın.
-- **macOS (`brew install raylib`):** İlgili klasörde `./derle_mac.sh` çalıştırın.
+- **Windows (`C:\raylib` veya MSYS2):** Ana klasördeki (veya ilgili alt klasördeki) `oyunu_ac.bat` dosyasına çift tıklayın.
+- **macOS (`brew install raylib`):** İlk kez indirdiyseniz klasörde terminali açıp `chmod +x oyunu_ac.command && ./oyunu_ac.command` yazın (veya `bash oyunu_ac.command`). Sonraki seferlerde `oyunu_ac.command` dosyasına çift tıklamanız yeterli.
+- **Not:** `oyunu_ac.bat` / `oyunu_ac.command` dosyasını klasörden tek başına Masaüstüne taşımayın; Masaüstünden açmak için sağ tık → **Kısayol Oluştur / Make Alias** kullanın.
 
 ## Kontroller
 - `W` / `S` veya `Yukarı` / `Aşağı`: 5 koridor arasında hareket
