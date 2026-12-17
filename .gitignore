@@ -1,0 +1,5 @@
+us_savunmasi
+*.exe
+*.o
+*.out
+.DS_Store
