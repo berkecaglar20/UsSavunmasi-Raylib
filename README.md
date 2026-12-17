@@ -13,6 +13,7 @@ Algoritmalar ve Programlama (C Programlama) dersi dönem projesi (Alternatif 3).
 ## Klasör Yapısı
 - **`Calisma_YorumSatirli/`**: Ekip olarak üzerinde çalışabileceğimiz, her fonksiyonu ve kuralı detaylı Türkçe yorum satırlarıyla açıklanmış geliştirme sürümü.
 - **`Teslim_YorumSatirsiz/`**: Hocaya teslim edilecek olan, tüm yorum satırlarından arındırılmış temiz sunum sürümü.
+- **`Yedek_Orjinal_Karakterler/`**: İlk kaydedilen orijinal orta çağ fantezi karakter görselleri ve yedek sürüm.
 
 ## Derleme ve Çalıştırma
 - **Windows (`C:\raylib` veya MSYS2):** Ana klasördeki (veya ilgili alt klasördeki) `oyunu_ac.bat` dosyasına çift tıklayın.
